@@ -10,7 +10,10 @@ pull request.
 
 ## Getting started
 
-1. Clone the repo
+1. Clone the repo:
+   ```
+   git clone https://github.com/Hariteja1904/my-first-pr-demo.git
+   ```
 2. Make a change on a new branch
 3. Open a pull request
 4. Merge it
